@@ -60,3 +60,8 @@ group :test do
 end
 
 gem "cssbundling-rails", "~> 1.4"
+
+# Shopify API and App gems
+gem 'shopify_app', '~> 20.1'  # Versión anterior más estable
+gem 'shopify_api', '~> 11.0'  # Versión anterior más estable
+gem 'dotenv-rails', groups: [:development, :test]
