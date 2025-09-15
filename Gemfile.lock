@@ -91,7 +91,6 @@ GEM
       msgpack (~> 1.2)
     brakeman (7.1.0)
       racc
-    browser_sniffer (2.4.0)
     builder (3.3.0)
     capybara (3.40.0)
       addressable
@@ -160,7 +159,6 @@ GEM
     marcel (1.0.4)
     matrix (0.4.3)
     mini_mime (1.1.5)
-    mini_portile2 (2.8.9)
     minitest (5.25.5)
     msgpack (1.8.0)
     multi_xml (0.7.1)
@@ -175,8 +173,7 @@ GEM
     net-smtp (0.5.1)
       net-protocol
     nio4r (2.7.4)
-    nokogiri (1.18.9)
-      mini_portile2 (~> 2.8.2)
+    nokogiri (1.18.9-x86_64-linux-gnu)
       racc (~> 1.4)
     oj (3.16.11)
       bigdecimal (>= 3.0)
@@ -283,7 +280,8 @@ GEM
       rexml (~> 3.2, >= 3.2.5)
       rubyzip (>= 1.2.2, < 3.0)
       websocket (~> 1.0)
-    shopify_api (11.1.0)
+    shopify_api (14.11.1)
+      activesupport
       concurrent-ruby
       hash_diff
       httparty
@@ -293,15 +291,15 @@ GEM
       securerandom
       sorbet-runtime
       zeitwerk (~> 2.5)
-    shopify_app (20.2.0)
+    shopify_app (22.5.2)
       activeresource
-      browser_sniffer (~> 2.0)
+      addressable (~> 2.7)
       jwt (>= 2.2.3)
       rails (> 5.2.1)
       redirect_safely (~> 1.0)
-      shopify_api (~> 11.1)
+      shopify_api (>= 14.7.0, < 15.0)
       sprockets-rails (>= 2.0.0)
-    sorbet-runtime (0.6.12507)
+    sorbet-runtime (0.6.12527)
     sprockets (4.2.2)
       concurrent-ruby (~> 1.0)
       logger
@@ -356,8 +354,8 @@ DEPENDENCIES
   rails (~> 7.2.2, >= 7.2.2.2)
   rubocop-rails-omakase
   selenium-webdriver
-  shopify_api (~> 11.0)
-  shopify_app (~> 20.1)
+  shopify_api (~> 14.11)
+  shopify_app (~> 22.5)
   sprockets-rails
   sqlite3 (~> 1.4)
   stimulus-rails
